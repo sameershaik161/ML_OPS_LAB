@@ -1,0 +1,35 @@
+{
+  "feature_names": [
+    "hour_of_day",
+    "day_type",
+    "rainfall_mm",
+    "vehicle_count",
+    "road_type",
+    "signal_wait_seconds"
+  ],
+  "numeric_features": [
+    "hour_of_day",
+    "rainfall_mm",
+    "vehicle_count",
+    "signal_wait_seconds"
+  ],
+  "categorical_features": [
+    "day_type",
+    "road_type"
+  ],
+  "target_column": "congestion_level",
+  "classes": [
+    "high",
+    "low",
+    "moderate"
+  ],
+  "best_model": "Logistic Regression",
+  "sample_request": {
+    "hour_of_day": 3,
+    "day_type": "weekday",
+    "rainfall_mm": 14.4,
+    "vehicle_count": 797.0,
+    "road_type": "arterial",
+    "signal_wait_seconds": 52.2
+  }
+}
